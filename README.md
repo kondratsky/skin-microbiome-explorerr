@@ -2,6 +2,8 @@
 
 A Next.js application for exploring skin microbiome data. Displays a list of microorganisms with filtering by type (bacteria/fungi) and sorting by relative abundance.
 
+**Live demo:** https://skin-microbiomee-explorerr.vercel.app
+
 ## Getting Started
 
 **Prerequisites:** Node.js 18+
