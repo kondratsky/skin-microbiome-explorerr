@@ -1,0 +1,37 @@
+@use '../../styles/variables' as *;
+
+.wrapper {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.label {
+  font-size: 0.875rem;
+  color: $color-text-muted;
+  white-space: nowrap;
+}
+
+.btn {
+  display: flex;
+  align-items: center;
+  gap: 0.375rem;
+  padding: 0.5rem 1rem;
+  border-radius: $radius-full;
+  font-size: 0.875rem;
+  font-weight: 500;
+  border: 1px solid $color-border;
+  background-color: $color-surface;
+  color: $color-text-secondary;
+  transition: color 0.15s, border-color 0.15s;
+
+  &:hover {
+    border-color: $color-border-hover;
+    color: $color-teal-700;
+  }
+
+  &:focus-visible {
+    outline: 2px solid $color-teal-600;
+    outline-offset: 2px;
+  }
+}

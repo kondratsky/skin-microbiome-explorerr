@@ -1,0 +1,30 @@
+@use '../../styles/variables' as *;
+
+.explorer {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  border-radius: $radius-xl;
+  background-color: $color-surface;
+  border: 1px solid $color-border;
+  box-shadow: $shadow-sm;
+  padding: 1rem;
+}
+
+.summary {
+  font-size: 0.875rem;
+  color: $color-text-muted;
+
+  strong {
+    font-weight: 600;
+    color: $color-text-secondary;
+  }
+}

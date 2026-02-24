@@ -1,36 +1,41 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Skin Microbiome Explorer
+
+A Next.js application for exploring skin microbiome data. Displays a list of microorganisms with filtering by type (bacteria/fungi) and sorting by relative abundance.
 
 ## Getting Started
 
-First, run the development server:
+**Prerequisites:** Node.js 18+
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Features
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- Filter microorganisms by type (all, bacteria, fungi)
+- Sort by relative abundance (ascending/descending)
+- Color-coded role badges (beneficial, neutral, pathogenic)
+- Responsive card grid layout
 
-## Learn More
+## Tech Stack
 
-To learn more about Next.js, take a look at the following resources:
+- Next.js 16 (App Router)
+- TypeScript
+- SCSS Modules
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Time Spent
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Approximately 2 hours.
 
-## Deploy on Vercel
+## What I Would Improve With More Time
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- **Real data source** — replace hardcoded mock data with an API route (`/api/microbes`) to simulate a real backend, making it easier to scale or swap in actual data later
+- **Search** — add a text input to filter microorganisms by name
+- **Detail page** — add a dedicated page per microorganism (`/microbes/[id]`) with extended information (description, associated conditions, habitat on skin)
+- **Accessibility** — add a skip-to-content link, improve focus management when the list updates after filtering, and ensure full keyboard navigation between cards
+- **Tests** — add unit tests for the filter/sort logic and component rendering using Vitest and React Testing Library
+- **URL state** — persist active filter and sort order in query params so the page state survives a refresh or can be shared via link
+- **Responsive design** — the card grid already adapts to screen size, but the toolbar, typography and card layout could be further refined for small mobile screens

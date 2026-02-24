@@ -1,0 +1,57 @@
+// Background & surface
+$color-bg: #f8fafc;
+$color-surface: #ffffff;
+$color-border: #e2e8f0;
+$color-border-hover: #99f6e4;
+
+// Text
+$color-text-primary: #0f172a;
+$color-text-secondary: #475569;
+$color-text-muted: #94a3b8;
+
+// Teal
+$color-teal-400: #2dd4bf;
+$color-teal-600: #0d9488;
+$color-teal-700: #0f766e;
+
+// Blue (bacteria badge)
+$color-blue-50: #eff6ff;
+$color-blue-200: #bfdbfe;
+$color-blue-700: #1d4ed8;
+
+// Violet (fungi badge)
+$color-violet-50: #f5f3ff;
+$color-violet-200: #ddd6fe;
+$color-violet-700: #6d28d9;
+
+// Emerald (beneficial)
+$color-emerald-50: #ecfdf5;
+$color-emerald-200: #a7f3d0;
+$color-emerald-500: #10b981;
+$color-emerald-700: #047857;
+
+// Amber (neutral)
+$color-amber-50: #fffbeb;
+$color-amber-200: #fde68a;
+$color-amber-400: #fbbf24;
+$color-amber-700: #b45309;
+
+// Red (pathogenic)
+$color-red-50: #fef2f2;
+$color-red-200: #fecaca;
+$color-red-500: #ef4444;
+$color-red-700: #b91c1c;
+
+// Border radius
+$radius-sm: 0.5rem;
+$radius-md: 0.75rem;
+$radius-lg: 1rem;
+$radius-xl: 1.25rem;
+$radius-full: 9999px;
+
+// Shadows
+$shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.06), 0 1px 2px rgba(0, 0, 0, 0.04);
+$shadow-md: 0 4px 12px rgba(0, 0, 0, 0.08), 0 2px 4px rgba(0, 0, 0, 0.05);
+
+// Typography
+$font-sans: Arial, Helvetica, sans-serif;
